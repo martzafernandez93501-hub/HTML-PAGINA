@@ -1,0 +1,164 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: white;
+  color: #202124;
+}
+
+/* HEADER SUPERIOR */
+header {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 18px;
+  padding: 14px 20px;
+  font-size: 13px;
+}
+
+header a {
+  text-decoration: none;
+  color: #202124;
+}
+
+header a:hover {
+  text-decoration: underline;
+}
+
+.apps-icon {
+  font-size: 20px;
+  cursor: pointer;
+  color: #5f6368;
+}
+
+.avatar {
+  width: 32px;
+  height: 32px;
+  background: #8ab4f8;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* CENTRO */
+main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: -80px;
+}
+
+/* LOGO GOOGLE con colores */
+.logo {
+  font-size: 92px;
+  font-weight: 400;
+  letter-spacing: -5px;
+  margin-bottom: 28px;
+  user-select: none;
+}
+.logo span:nth-child(1) { color: #4285F4; } /* G azul */
+.logo span:nth-child(2) { color: #EA4335; } /* o rojo */
+.logo span:nth-child(3) { color: #FBBC05; } /* o amarillo */
+.logo span:nth-child(4) { color: #4285F4; } /* g azul */
+.logo span:nth-child(5) { color: #34A853; } /* l verde */
+.logo span:nth-child(6) { color: #EA4335; } /* e rojo */
+
+/* BARRA DE BÚSQUEDA */
+.buscador {
+  display: flex;
+  align-items: center;
+  width: 580px;
+  max-width: 90%;
+  height: 48px;
+  border: 1px solid #dfe1e5;
+  border-radius: 24px;
+  padding: 0 16px;
+  gap: 12px;
+}
+
+.buscador:hover {
+  box-shadow: 0 1px 6px rgba(32, 33, 36, .28);
+}
+
+.buscador input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 16px;
+}
+
+.icono {
+  color: #9aa0a6;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+/* BOTONES */
+.botones {
+  margin-top: 28px;
+  display: flex;
+  gap: 12px;
+}
+
+.botones button {
+  background: #f8f9fa;
+  border: 1px solid #f8f9fa;
+  border-radius: 4px;
+  padding: 10px 18px;
+  font-size: 14px;
+  color: #3c4043;
+  cursor: pointer;
+}
+
+.botones button:hover {
+  border: 1px solid #dadce0;
+  box-shadow: 0 1px 1px rgba(0,0,0,.1);
+}
+
+/* FOOTER */
+footer {
+  background: #f2f2f2;
+  font-size: 14px;
+  color: #70757a;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 30px;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.footer-links div {
+  display: flex;
+  gap: 28px;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #70757a;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  .logo { font-size: 64px; }
+  .footer-links { justify-content: center; }
+}
